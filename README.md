@@ -66,3 +66,20 @@ CY держит всё своё состояние в отдельном кат�
 <div align="center">
 <sub>SYMBIOTYC · CY i1a · cyborg AI coding agent</sub>
 </div>
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- CY API Worker / gateway sector Wiki mapping: **UNMAPPED** — no CY-specific sector page was verified in the public component catalog or authorized Cloud Wiki tree.
+- Remediation owner: SYMBIOTYC CY platform documentation
+- Remediation: publish or identify a public-safe gateway contract page; production endpoint health remains unverified.
+
+### Ownership
+- CY API Worker source and deployment configuration: this repository
+- Related IDE integration: [SYMBIOTYC/CYIDE](https://github.com/SYMBIOTYC/CYIDE)
+- Public platform contracts: SYMBIOTYC/CLOUD
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
